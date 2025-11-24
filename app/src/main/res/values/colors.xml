@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_blue">#1976D2</color>
+    <color name="primary_dark_blue">#0D47A1</color>
+    <color name="accent_teal">#009688</color>
+    
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="background_gray">#F5F5F5</color>
+    
+    <color name="task_old_1_month">#FFF59D</color> <!-- Softer Yellow -->
+    <color name="task_old_2_months">#EF9A9A</color> <!-- Softer Red -->
+    <color name="task_normal">#A5D6A7</color> <!-- Softer Green -->
+</resources>

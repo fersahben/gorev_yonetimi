@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Görev Yönetimi</string>
+    <string name="welcome_message">Hoş Geldiniz</string>
+    <string name="login_button">Giriş Yap</string>
+    <string name="set_password_title">Şifre Belirle</string>
+    <string name="enter_password_hint">Şifrenizi Girin</string>
+    <string name="confirm_password_hint">Şifrenizi Onaylayın</string>
+    <string name="save_password">Şifreyi Kaydet</string>
+    <string name="forgot_password">Şifremi Unuttum</string>
+    <string name="password_mismatch">Şifreler eşleşmiyor</string>
+    <string name="password_empty">Şifre boş olamaz</string>
+    <string name="login_success">Giriş Başarılı</string>
+    <string name="login_failed">Hatalı Şifre</string>
+    
+    <string name="dashboard_title">Görevlerim</string>
+    <string name="open_tasks_count">Açık Görevler: %d</string>
+    <string name="no_tasks">Henüz görev yok</string>
+    <string name="add_task">Görev Ekle</string>
+    
+    <string name="task_title_hint">Başlık</string>
+    <string name="task_desc_hint">Açıklama</string>
+    <string name="task_date_hint">Tarih Seçin</string>
+    <string name="save_task">Kaydet</string>
+    <string name="importance_level">Önem Derecesi</string>
+    <string name="low">Düşük</string>
+    <string name="medium">Orta</string>
+    <string name="high">Yüksek</string>
+</resources>

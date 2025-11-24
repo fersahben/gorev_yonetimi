@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_export_active"
+        android:title="Aktif Görevleri Dışa Aktar (CSV)"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_export_completed"
+        android:title="Tamamlananları Dışa Aktar (CSV)"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_logout"
+        android:title="Güvenli Çıkış"
+        app:showAsAction="never" />
+</menu>
